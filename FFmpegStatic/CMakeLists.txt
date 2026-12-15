@@ -8,6 +8,7 @@ set( CMAKE_C_EXTENSIONS OFF )
 # Assembly language
 enable_language( ASM_NASM )
 set( CMAKE_ASM_NASM_OBJECT_FORMAT elf64 )
+string( APPEND CMAKE_ASM_NASM_FLAGS_RELEASE " -g -F dwarf" )
 
 # Position-independent code
 set( CMAKE_POSITION_INDEPENDENT_CODE ON )

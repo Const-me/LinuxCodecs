@@ -58,7 +58,7 @@ In the command-line shell, navigate to FFmpegStatic subfolder and run `config-li
 
 In the command-line shell, navigate to the root of the cloned repository, and run `build.sh` script there.
 
-If compiled successfully, the output file should be `AudioCodecs/x64/linux/bin/AudioCodecs.amd64.so`
+If compiled successfully, the output files should be in `x64/Linux.bin`: `AudioCodecs.amd64.so` is the DLL, `AudioCodecs.amd64.dbg` debug symbols.
 
 ## Windows
 
